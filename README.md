@@ -132,3 +132,17 @@ Passionate about transforming complex datasets into actionable business insights
 ---
 
 ⭐ Thank you for exploring my Healthcare Analytics project!
+
+## 📊 Power BI Dashboard Previews
+
+### 1. Healthcare Overview Dashboard
+
+![Healthcare Overview](Screenshot%202026-12-19%20145957.png)
+
+### 2. Patient Analytics Dashboard
+
+![Patient Analytics](Screenshot%202026-12-19%20150025.png)
+
+### 3. Financial Analytics Dashboard
+
+![Financial Analytics](Screenshot%202026-12-19%20150108.png)
